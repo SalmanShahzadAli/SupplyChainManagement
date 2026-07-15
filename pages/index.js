@@ -39,7 +39,7 @@ const index = () => {
         setGetModel={setGetModel}
         setStartModal={setStartModal} />
       <Table
-        setCreateShipmentModal={setCreateShipmentModel}
+        setCreateShipmentModel={setCreateShipmentModel}
         allShipmentsdata={allShipmentsdata} />
       <Form
         createShipmentModel={createShipmentModel}

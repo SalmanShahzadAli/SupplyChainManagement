@@ -31,7 +31,7 @@ export const TrackingProvider = ({children}) => {
                 reciever,
                 new Date(pickupTime).getTime(),
                 distance,
-                ethers.putils.parseUnits(price,18),
+                ethers.utils.parseUnits(price,18),
                 {
                     value: ethers.utils.parseUnits(price,18),
                 }
